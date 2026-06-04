@@ -1,0 +1,27 @@
+Nama : Wilda Safinah
+Lahir : Kedri, 21 Mei 2005
+Kota : Kediri
+Jenis Kelamin : Perempuan
+Status : Mahasiswa
+Alamat : Burengan, Pesantren, Kedri
+
+Kontak : 085733510508
+Email :wildasafinah95@gmail.com
+Linkedin :
+Github :https://github.com/wildauyee
+Alamat :Burengan, Pesantren, Kedri
+
+Tentang Saya :
+saya seorang wanita ceo 
+
+Pendidikan :
+1. SMK Negeri 3 Kota Kediri (Multimedia)
+
+Pengalama Kerja
+1. Kerja Kelompok
+2. Jualan Kuliner
+
+Keahlian Teknis
+1. C++
+2. Python
+3. Htmll
